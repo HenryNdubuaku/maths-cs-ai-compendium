@@ -1,6 +1,6 @@
-# Moved to Cognition Compendium
+# Moved to Intelligent Systems Compendium
 
-This repo has moved to [https://github.com/HenryNdubuaku/cognition-compendium](https://github.com/HenryNdubuaku/cognition-compendium).
+This repo has moved to [https://github.com/HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium).
 
-- **Repository**: [github.com/HenryNdubuaku/cognition-compendium](https://github.com/HenryNdubuaku/cognition-compendium)
-- **Read online**: [henryndubuaku.github.io/cognition-compendium](https://henryndubuaku.github.io/cognition-compendium/)
+- **Repository**: [github.com/HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium)
+- **Read online**: [henryndubuaku.github.io/intelligent-systems-compendium](https://henryndubuaku.github.io/intelligent-systems-compendium/)
